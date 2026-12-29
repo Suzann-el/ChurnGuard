@@ -1,1 +1,6 @@
 telco_churn.csv 
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+.tmp/
+Untitled.ipynb
